@@ -1,0 +1,39 @@
+<section class="bg-gradient-to-r from-primary to-secondary text-white py-12">
+  <div class="container mx-auto px-4">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">
+        Find EV Charging Stations Near You
+      </h2>
+      <p class="mb-8 text-lg">
+        Locate the nearest charging points, check availability, and plan your
+        route with confidence
+      </p>
+      <div class="bg-white rounded-lg shadow-lg p-2 flex">
+        <input
+          type="text"
+          id="location-search"
+          placeholder="Enter your location or ZIP code"
+          class="flex-grow px-4 py-3 text-gray-800 focus:outline-none rounded-l-lg"
+        />
+        <button
+          id="search-btn"
+          class="bg-primary hover:bg-green-600 text-white px-6 py-3 rounded-r-lg transition flex items-center"
+        >
+          <i class="fas fa-search mr-2"></i> Search
+        </button>
+      </div>
+      <div class="mt-4 flex flex-wrap justify-center gap-2">
+        <button
+          class="current-location-btn bg-white/20 hover:bg-white/30 backdrop-blur-sm px-4 py-2 rounded-lg transition flex items-center"
+        >
+          <i class="fas fa-location-arrow mr-2"></i> Use Current Location
+        </button>
+        <button
+          class="map-view-btn bg-white/20 hover:bg-white/30 backdrop-blur-sm px-4 py-2 rounded-lg transition flex items-center"
+        >
+          <i class="fas fa-map-marked-alt mr-2"></i> Map View
+        </button>
+      </div>
+    </div>
+  </div>
+</section>

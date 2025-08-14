@@ -1,0 +1,58 @@
+<main class="container mx-auto px-4 py-8 grid grid-cols-1 lg:grid-cols-3 gap-8">
+  <!-- Map -->
+  <div class="lg:col-span-2 bg-white rounded-lg shadow-lg overflow-hidden">
+    <div id="map" class="w-full h-[500px]"></div>
+  </div>
+  <!-- Sidebar -->
+  <aside class="space-y-6">
+    <!-- Filters -->
+    <div class="bg-white p-4 rounded-lg shadow">
+      <h3 class="font-bold text-lg mb-3">Filter Stations</h3>
+      <div class="space-y-2">
+        <label class="flex items-center">
+          <input type="checkbox" class="form-checkbox text-primary" checked />
+          <span class="ml-2">Available Now</span>
+        </label>
+        <label class="flex items-center">
+          <input type="checkbox" class="form-checkbox text-primary" />
+          <span class="ml-2">DC Fast Charging</span>
+        </label>
+        <label class="flex items-center">
+          <input type="checkbox" class="form-checkbox text-primary" />
+          <span class="ml-2">Level 2</span>
+        </label>
+      </div>
+    </div>
+    <!-- Station List -->
+    <div class="bg-white p-4 rounded-lg shadow">
+      <h3 class="font-bold text-lg mb-3">Nearby Stations</h3>
+      <div class="space-y-4">
+        <div
+          class="station-card border-b pb-4 cursor-pointer hover:bg-gray-50 p-2 rounded"
+        >
+          <h4 class="font-semibold text-primary">Green Energy Hub</h4>
+          <p class="text-sm text-gray-600">123 Main St, Downtown</p>
+          <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded"
+            >Available</span
+          >
+        </div>
+        <div
+          class="station-card border-b pb-4 cursor-pointer hover:bg-gray-50 p-2 rounded"
+        >
+          <h4 class="font-semibold text-primary">Tesla Supercharger</h4>
+          <p class="text-sm text-gray-600">456 Oak Ave, Midtown</p>
+          <span class="text-xs bg-yellow-100 text-yellow-700 px-2 py-1 rounded"
+            >Occupied</span
+          >
+        </div>
+        <div class="station-card cursor-pointer hover:bg-gray-50 p-2 rounded">
+          <h4 class="font-semibold text-primary">City Mall Charging</h4>
+          <p class="text-sm text-gray-600">789 Shopping Blvd, Westside</p>
+          <span class="text-xs bg-green-100 text-green-700 px-2 py-1 rounded"
+            >Available</span
+          >
+        </div>
+      </div>
+    </div>
+  </aside>
+</main>
